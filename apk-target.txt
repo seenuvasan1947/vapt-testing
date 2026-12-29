@@ -26,3 +26,4 @@
 CMRL_1782985127676.zip|||--name CMRL_1782985127676 --patch-only
 ChettiarMatrimony_1789382154914.zip|||--name ChettiarMatrimony_1789382154914 --patch-only
 Nithra_Matrimony_1789444066115.zip|||--name Nithra_Matrimony_1789444066115 --patch-only
+targets/Aarohi_1792600227644.zip|||--name Aarohi_1792600227644 --app-only --combine
